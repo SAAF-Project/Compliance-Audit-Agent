@@ -104,7 +104,11 @@ def main(argv=None):
         for number in GUIDELINES_TO_CHECK:
             print(f"Processing Guideline {number}")
             result = utils.main(number, sections)
-            if result is None:
+            # A returned container/string can still contain no result at all.
+            # This is a launcher completeness check, not findings validation.
+            if result is None or (
+                isinstance(result, (dict, list, tuple)) and not result
+            ) or (isinstance(result, str) and not result.strip()):
                 missing_result = True
             else:
                 results.append(result)

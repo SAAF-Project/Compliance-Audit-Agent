@@ -36,7 +36,7 @@ standard or a determination of legal applicability.
 | CAA-PUB-01 — Status requires no private runtime or inputs; a public checkout cannot claim an audit ran. | `[code]` | Status/missing-runtime tests in `tests/public_entrypoint/test_cli.py`; exits 0 for metadata or 2 for a missing runtime. |
 | CAA-PUB-02 — Import is inert and runtime selection is limited to the explicit regular sibling helper. | `[code]` | Import test, working-directory helper rejection, symlink rejection and synthetic positive sibling case. This is not a sandbox for supplied private code. |
 | CAA-PUB-03 — Malformed or missing selected guideline input and inconsistent replay flags cannot start the helper. | `[code]` | Invalid JSON/type/text/duplicate-key cases and flag tests; no provider is used. |
-| CAA-PUB-04 — Missing results/replies and runtime failures cannot report launcher success. | `[code]` | No-result/partial replay/private SystemExit tests; partial artifacts remain; exception-content sentinel is not echoed. |
+| CAA-PUB-04 — Missing results/replies and runtime failures cannot report launcher success. | `[code]` | None/empty-object/empty-list/blank-text, partial replay and private SystemExit tests; partial artifacts remain; exception-content sentinel is not echoed. |
 | CAA-PUB-05 — A same-name combined artifact cannot overwrite earlier evidence. | `[code]` | Fixed-clock retry test preserves the previous bytes; private-helper idempotency and repeated provider work remain unverified. |
 | CO-1..CO-5 — Evidence validity, private runtime behavior, confidentiality and assessment quality. | `[review]` / `[llm]` | **Not assessed in this public run.** Stubs and old observations do not establish these controls. |
 

@@ -144,6 +144,15 @@ class PublicLauncher(unittest.TestCase):
         self.assertIn("No guideline produced results", result.stderr)
         self.assertEqual(list(self.progress.glob("output_combined*")), [])
 
+    def test_empty_result_values_cannot_complete_the_launcher(self):
+        for value in ["{}", "[]", "()", "''", "'  '"]:
+            with self.subTest(value=value):
+                self.stub(result=value)
+                result = self.run_cli()
+                self.assertEqual(result.returncode, 2)
+                self.assertIn("No guideline produced results", result.stderr)
+                self.assertEqual(list(self.progress.glob("output_combined*")), [])
+
     def test_missing_saved_reply_retains_partial_artifact_but_returns_incomplete(self):
         self.stub(missing="['synthetic-stage']")
         result = self.run_cli("--load-progress", "synthetic-run")
