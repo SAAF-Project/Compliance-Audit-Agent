@@ -4,11 +4,13 @@
 and cannot perform a policy audit. The status and refusal commands below run
 without a provider key, site packages or private material.
 
-A pilot company policy compliance auditing assistant. Given a regulatory
-guideline, it narrows down to the internal policies that matter, runs more
-than one independent reasoning pass over them, reconciles what each pass
-found, and produces a single consolidated audit report for a human auditor
-to review.
+## What it does
+
+The public launcher reports its distribution status and validates the startup
+requirements for a separately supplied assessment runtime. The original pilot
+design takes a regulatory guideline, narrows down to the internal policies that
+matter, runs more than one independent reasoning pass over them, reconciles the
+results, and produces a consolidated audit report for a human auditor to review.
 
 **This is a straight-through processing tool, not an interactive/agentic
 assistant.** It follows a fixed sequence of stages rather than improvising
@@ -16,9 +18,16 @@ its own plan, and a human auditor reviews the output before it is used for
 anything. The exact number of stages, their order, and how they communicate
 with each other are intentionally not detailed here.
 
-This is the working-code home for a plan submitted as part of a SAAF
+This is the public repository for a plan submitted as part of a SAAF
 hackathon exercise. What the agent is judged against is in
 [`AUDIT-CRITERIA.md`](AUDIT-CRITERIA.md).
+
+## Input and output
+
+In the public checkout, `--status` emits JSON with `pipeline_verified: false`.
+A normal invocation reports the missing runtime helper and exits with code 2.
+The guideline intake and consolidated audit report described above belong to the
+separately supplied assessment runtime and its human review process.
 
 ## Design focus
 
@@ -47,7 +56,7 @@ sufficient to run the pipeline or to reconstruct how it works internally. The
 new public tests cover only the launch protocol with small newly authored stubs;
 they do not restore or execute the withdrawn private tests or samples.
 
-## Public status and checks
+## Install and run the public launcher
 
 The public launcher and tests need only Python's standard library. CI checks
 Python 3.10 and 3.12; no package installation, provider key or `.env` is needed.
@@ -86,7 +95,7 @@ valid findings, adequate audit evidence or a passing assessment. `--load-progres
 is a request to the private runtime: the public launcher cannot prove no provider
 call occurred. `--no-data-testmode` requires both `--validate` and `--load-progress`.
 
-## Known gaps / TODO
+## Limitations and remaining work
 
 - Add user checkpoints so auditors can pause mid-run, give feedback, and
   have only the affected part of the analysis redone, instead of the tool
@@ -119,6 +128,9 @@ review tasks: the public code cannot establish the private implementation's
 model version, processing region, retention, allowed tools or control operation.
 The historical author is Junhan Wen; a preferred private contact and current
 accepted ownership still need confirmation. No license grant is inferred.
+
+This README was updated with AI assistance in preparation for the SAAF
+symposium on 8 December 2026.
 
 ## Security notes
 
