@@ -96,7 +96,7 @@ the objectives of the regulation or policies it happens to assess.
 - Given a selector result whose policy titles match files in the policy folder,
   the compliance checker and the gap identifier receive only those files.
 - Given a run, the selector output is saved together with the mapping from each
-  policy label (`Policy A`, `Policy B`, …) to its file name.
+  policy label, such as `Policy A` or `Policy B`, to its file name.
 - Given any stage (selector, compliance, gap, reporter), the prompt and
   knowledge sent to the model and the raw reply are written to the progress
   folder with the guideline number and run timestamp.

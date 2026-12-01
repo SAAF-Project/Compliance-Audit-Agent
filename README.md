@@ -97,6 +97,9 @@ call occurred. `--no-data-testmode` requires both `--validate` and `--load-progr
 
 ## Limitations and remaining work
 
+The items below concern the separately supplied assessment runtime. The public
+launcher boundary and its offline checks are described above.
+
 - Add user checkpoints so auditors can pause mid-run, give feedback, and
   have only the affected part of the analysis redone, instead of the tool
   running straight through every time.
