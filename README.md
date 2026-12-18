@@ -130,7 +130,8 @@ mapping, model/data residency, command restrictions and licensing. These remain
 review tasks: the public code cannot establish the private implementation's
 model version, processing region, retention, allowed tools or control operation.
 The historical author is Junhan Wen; a preferred private contact and current
-accepted ownership still need confirmation. No license grant is inferred.
+accepted ownership still need confirmation. The [MIT licence](LICENSE) covers Mathijs Schouten’s own contributions. Other authors retain their rights.
+The private assessment pipeline is outside this grant.
 
 This README was updated with AI assistance in preparation for the SAAF
 symposium on 8 December 2026.
@@ -141,7 +142,7 @@ The current public distribution intentionally omits the assessment engine,
 internal prompts, private test suite and sample material. Do not recover those
 artifacts from history and republish them as part of routine repair. The original
 author remains Junhan Wen; this batch does not assign a current accepted owner,
-contact SLA or license. Vulnerability reporting follows the
+contact SLA or rights in the private pipeline. Vulnerability reporting follows the
 [central SAAF security policy](https://github.com/SAAF-Project/.github/blob/main/SECURITY.md).
 Never post policy text or secrets in a public issue.
 
