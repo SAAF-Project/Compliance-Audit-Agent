@@ -130,7 +130,7 @@ mapping, model/data residency, command restrictions and licensing. These remain
 review tasks: the public code cannot establish the private implementation's
 model version, processing region, retention, allowed tools or control operation.
 The historical author is Junhan Wen; a preferred private contact and current
-accepted ownership still need confirmation. The [MIT licence](LICENSE) covers Mathijs Schouten’s own contributions. Other authors retain their rights.
+accepted ownership still need confirmation. SAAF uses the [MIT licence](LICENSE) for its original work. See [coverage and exceptions](NOTICE.md) for the contributions covered here. Other authors retain their rights.
 The private assessment pipeline is outside this grant.
 
 This README was updated with AI assistance in preparation for the SAAF
